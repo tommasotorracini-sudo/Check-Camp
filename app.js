@@ -315,8 +315,8 @@
     clearTimeout(notifyGame._t); notifyGame._t = setTimeout(() => { $('#notice').hidden = true; }, 10000);
     try {
       if ('Notification' in window && Notification.permission === 'granted') {
-        if (navigator.serviceWorker && navigator.serviceWorker.controller) navigator.serviceWorker.ready.then(r => r.showNotification(title, { body, icon: 'icons/icon-192.png' })).catch(() => {});
-        else new Notification(title, { body, icon: 'icons/icon-192.png' });
+        if (navigator.serviceWorker && navigator.serviceWorker.controller) navigator.serviceWorker.ready.then(r => r.showNotification(title, { body, icon: 'icon-192.png' })).catch(() => {});
+        else new Notification(title, { body, icon: 'icon-192.png' });
       }
     } catch (e) { /* basta l'avviso nell'app */ }
   }
